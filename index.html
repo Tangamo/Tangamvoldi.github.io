@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TangamoCompany </title>
+    <link rel="stylesheet" href="Claupe-en Vente-Direct.css">
+    <script src="https://kit.fontawesome.com/3010b1eaf1,js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+     <!--- header ou bien en tete pour le logo , menu et button login-->
+     <header>
+        <!--menu responsive-->
+
+<div class="menu_toggle">
+    <span></span>
+</div>
+
+
+
+        <div class="logo">
+            <p><span>Claupe</span>-en Vente-Direct</p>
+            
+            
+        </div>
+        <ul class="menu">
+            <li><a href="#home">Acceuil</a></li>
+            <li><a href="#habits">Article</a></li>
+            <li><a href="#Services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+                    <!---des liens pour une compte , appel et message vers l'entreprise -->
+
+        <a href="inscripion.html"><i class="fa-solid fa-user"></i></a>
+        <a href="tangamovoldi6@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="+243891157395"><i class="fa-solid fa-phone"></i></a>
+        
+<!--- un tableau quii va mettre et calculer tout le produit a cheter par client -->
+
+
+        
+       
+     </header>
+      <!---section pour Acceuil -->
+
+      <section id="home">
+        <div class="left">
+            <h1>Optimisez votre budget en réglant vos<span> achats vestimentaires tout en</span> économisant.</h1>
+            <p>La pricipale plate-forme de commerce électronique decouvrez une selection elegante et abordable sur notre site de vente en ligne de vetements , trouvez votre style unique a des prix attractifs sur notre plateforme</p>
+            <a href="carte.html">Passez vos commandes</a>
+        </div>
+      </section>
+
+
+    <!---LA partie pour le panier d'achat -->
+
+    <div id="panier">
+        <h1>Panier</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Quantité</th>
+                    <th>Prix</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Les éléments du panier seront ajoutés ici -->
+            </tbody>
+        </table>
+        <div id="buttons">
+            <button onclick="viderPanier()">Vider le panier</button>
+            <button onclick="afficherPaiement()">Paiement</button>
+        </div>
+        <div id="payment-options">
+            <button>Orange Money</button>
+            <button>Airtel Money</button>
+            <button>M-pesa</button>
+        </div>
+    </div>
+
+     <!---les articles ou produits -->
+
+     <section id="habits">
+        <h1 class="section_title"> </h1>
+        <div class="images">
+       <ul>
+        
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+        <li class="habits">
+            <div>
+                <img src="carte1. airprod couleur.jpg" alt="">
+            </div>
+            <span> chemise</span>
+            <span>30$</span>
+            <button onclick="ajouterAuPanier('Chemise', 1, 30)">Ajouter</button>
+        </li>
+
+       
+       
+    
+        <script>
+            // Charger le panier depuis le localStorage au chargement de la page
+            let panier = JSON.parse(localStorage.getItem('panier')) || [];
+        
+            // Fonction pour ajouter un produit au panier
+            function ajouterAuPanier(nom, quantite, prix) {
+                // Vérifier si le produit est déjà dans le panier
+                let produitExistant = panier.find(item => item.nom === nom);
+        
+                if (produitExistant) {
+                    produitExistant.quantite += quantite;
+                    produitExistant.total = produitExistant.quantite * produitExistant.prix;
+                } else {
+                    panier.push({ nom, quantite, prix, total: quantite * prix });
+                }
+        
+                // Sauvegarder le panier dans le localStorage
+                localStorage.setItem('panier', JSON.stringify(panier));
+        
+                afficherPanier();
+            }
+        
+            // Fonction pour afficher le panier
+            function afficherPanier() {
+                let tbody = document.querySelector("#panier tbody");
+                tbody.innerHTML = ""; // Vider le tableau avant de le remplir à nouveau
+        
+                panier.forEach((produit, index) => {
+                    let row = `<tr>
+                        <td>${produit.nom}</td>
+                        <td>${produit.quantite}</td>
+                        <td>${produit.prix} $</td>
+                        <td>${produit.total} $</td>
+                        <td><button onclick="supprimerProduit(${index})">Supprimer</button></td>
+                    </tr>`;
+                    tbody.innerHTML += row;
+                });
+            }
+        
+            // Fonction pour vider le panier
+            function viderPanier() {
+                panier = [];
+                localStorage.setItem('panier', JSON.stringify(panier)); // Sauvegarder un panier vide
+                afficherPanier();
+            }
+        
+            // Fonction pour supprimer un produit du panier
+            function supprimerProduit(index) {
+                panier.splice(index, 1);
+                localStorage.setItem('panier', JSON.stringify(panier)); // Sauvegarder après suppression
+                afficherPanier();
+            }
+        
+            // Afficher le panier lors du chargement de la page
+            afficherPanier();
+        </script>
+        
+
+
+ <!---section pour les services -->
+
+ <section id="Services">
+    <h1 class="section_title"> </h1>
+    <div class="list_services">
+        <div class="Services">
+            <i class="fa-solid fa-shop"></i>
+            <h3> habilements </h3>
+            <p>   </p>
+            <a href="carte2.html"class="read_more">voir plus</a>
+        </div>
+       
+</section>
+
+
+<!--section pour contact-->
+
+<section id="contact">
+<h1 class="section_title">  </h1>
+<div class="localisation_contact_div">
+    <div class="localisation">
+        <h3>Notre Adresse</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.195743707841!2d15.342686509567985!3d-4.37439264677906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a6a371175683e17%3A0x56b93a29ce0f3201!2s%C3%89changeur%20de%20Kinshasa!5e0!3m2!1sfr!2scd!4v1714772347944!5m2!1sfr!2scd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="form_contact">
+        <h3>Envoyer un message</h3>
+        <from action="#">
+            <input type="text"placeholder="Nom:">
+            <input type="email"placeholder="Adresse Mail:">
+            <input type="text"placeholder="Objet:">
+            <textarea name="" id="" cols="30" rows="10" placeholder="Message"></textarea>
+            <input type="submit" value="Envoyer">
+        </from>
+    </div>
+</div>
+</section>
+
+<footer>
+<p>TangamoCompany  Vente-Direct copyright 20224 </p>
+<p></p>
+</footer>
+        
+</body>
+</html>
